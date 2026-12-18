@@ -1,7 +1,7 @@
 # StangaNetLib.Concurrency
 
 [![.NET CI](https://github.com/StangaNet/StangaNetLib.Concurrency/actions/workflows/main.yml/badge.svg)](https://github.com/StangaNet/StangaNetLib.Concurrency/actions/workflows/main.yml)
-![NuGet](https://img.shields.io/badge/nuget-1.0.2-blue)
+![NuGet](https://img.shields.io/badge/nuget-2.0.0-blue)
 ![.NET](https://img.shields.io/badge/.NET-10.0%20%7C%2011.0-512BD4)
 
 Simplified threading and concurrent data-access utilities for .NET: keyed locks, async throttling, bounded work queues, debouncing, and atomic counters. Built on [`StangaNetLib.Core`](https://github.com/StangaNet/StangaNetLib.Core) (`Result` / `Error`).
@@ -28,7 +28,7 @@ The package is hosted on **GitHub Packages** (pulls `StangaNetLib.Core` from the
 
 ```xml
 <!-- .csproj -->
-<PackageReference Include="StangaNetLib.Concurrency" Version="1.0.2" />
+<PackageReference Include="StangaNetLib.Concurrency" Version="2.0.0" />
 ```
 
 ## Supported frameworks
